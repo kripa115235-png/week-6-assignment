@@ -1,0 +1,37 @@
+/* Apply border-box sizing to all elements */
+* {
+  box-sizing: border-box;
+}
+
+/* Set the default appearance of the entire application */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f0f5ff;
+  color: #1e293b;
+}
+
+/* Set default styles for buttons, inputs, and textareas */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Set consistent heading colors */
+h1,
+h2,
+h3 {
+  color: #1e3a8a;
+}
+
+/* Set the default link appearance */
+a {
+  text-decoration: none;
+}
+
+/* Ensure buttons display a pointer on hover */
+button {
+  cursor: pointer;
+}
